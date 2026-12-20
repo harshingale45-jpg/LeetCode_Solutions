@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0412-fizz-buzz) |
 | [0836-rectangle-overlap](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0344-reverse-string](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0412-fizz-buzz) |
 | [0678-valid-parenthesis-string](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -290,5 +292,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0412-fizz-buzz) |
 | [1603-design-parking-system](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
