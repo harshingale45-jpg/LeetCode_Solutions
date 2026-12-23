@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
 | [0706-design-hashmap](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0706-design-hashmap) |
 | [0835-image-overlap](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0835-image-overlap) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/0136-single-number) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/harshingale45-jpg/LeetCode_Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
